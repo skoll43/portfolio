@@ -11,8 +11,7 @@
     },
     "presentacion": "Me interesa cómo funcionan las redes y cómo hacerlas más confiables. Combino soporte TI, automatización con Python y prácticas DevOps. Disfruto aprender, experimentar y documentar lo que construyo.",
     "sobreMi": [
-      "En Context Mode pasé de reportar un fallo en Windows a contribuir con siete commits al proyecto. Automaticé la creación de instrucciones para Copilot en VS Code y corregí errores de carga de archivos y cierres inesperados en las pruebas.",
-      "En mi propia versión de Context Mode también integré una consulta de precios de modelos de IA con caché y desarrollé un prototipo en SQLite para relacionar eventos de una sesión.",
+      "Tras reportar un fallo en Windows, aporté siete commits a Context Mode. Automaticé la configuración de instrucciones para GitHub Copilot en VS Code, Gemini CLI y OpenCode. También corregí fallos en la carga de módulos y la ejecución de pruebas.",
       "En Containerlab, una herramienta para crear laboratorios de redes, simplifiqué un comando de configuración para que use el nombre del usuario actual de forma automática.",
       "Para facilitar la instalación de Aider en Android con Termux, publiqué una guía paso a paso y compartí 20 paquetes precompilados."
     ],
@@ -24,14 +23,6 @@
       {
         "texto": "siete commits",
         "url": "https://github.com/mksglu/context-mode/commits/?author=skoll43"
-      },
-      {
-        "texto": "consulta de precios",
-        "url": "https://github.com/skoll43/context-mode/commit/02e3e9a3d130328e48861e370ac59e67e33c21ba"
-      },
-      {
-        "texto": "prototipo en SQLite",
-        "url": "https://github.com/skoll43/context-mode/commit/7445ac9057fb16a933905f5c10f652233c83cc49"
       },
       {
         "texto": "Containerlab",
