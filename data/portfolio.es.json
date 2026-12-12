@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "idioma": "es-CL",
+  "perfil": {
+    "nombre": "Lukas Lee Navarro",
+    "titular": "Soporte de redes y automatización",
+    "ubicacion": "Biobío, Chile",
+    "foto": {
+      "ruta": "images/lukas.jpg",
+      "alt": "Retrato de Lukas Lee Navarro"
+    },
+    "presentacion": "He dado soporte a equipos de salud y preparado redes en establecimientos educacionales del Biobío. Me interesa documentar cómo funcionan los servicios de red y mantenerlos operativos.",
+    "sobreMi": [
+      "En el Hospital Penco-Lirquén atendí incidencias de conectividad, habilité puntos de red y participé en la automatización de tareas del equipo de TI.",
+      "Para la aplicación en línea de PISA 2025, evalué la infraestructura de distintos colegios y acompañé a los equipos durante la prueba. En mis proyectos uso Python para automatizar tareas de red y Docker y Jenkins para desplegar aplicaciones."
+    ]
+  },
+  "experiencia": [
+    {
+      "id": "hospital-penco-lirquen",
+      "cargo": "Asistente de Soporte Computacional",
+      "organizacion": "Hospital Penco-Lirquén",
+      "tipo": "Práctica profesional",
+      "ubicacion": "Penco, Biobío, Chile",
+      "inicio": "2025-12",
+      "fin": "2026-03",
+      "funciones": [
+        "Diagnostiqué y resolví problemas de hardware, software y conectividad de forma presencial y remota.",
+        "Habilité y verifiqué puntos de red, configuré cuentas de usuario y mantuve actualizado el inventario de equipos.",
+        "Participé en el desarrollo web y la automatización de tareas administrativas del departamento de TI."
+      ]
+    },
+    {
+      "id": "pisa-2025",
+      "cargo": "Asistente de Informática",
+      "organizacion": "INGEMAS y Tri Ingeniería (UTP)",
+      "proyecto": "Aplicación de PISA 2025",
+      "ubicacion": "Biobío, Chile",
+      "inicio": "2025-08",
+      "fin": "2025-10",
+      "funciones": [
+        "Evalué la infraestructura de red de establecimientos educacionales en distintas ciudades del Biobío.",
+        "Configuré equipos y servidores y automaticé tareas mediante scripts.",
+        "Presté soporte técnico durante la aplicación simultánea de la prueba en línea."
+      ]
+    }
+  ],
+  "formacion": [
+    {
+      "institucion": "Duoc UC",
+      "programa": "Ingeniería en Conectividad y Redes",
+      "inicio": "2020",
+      "fin": "2024"
+    },
+    {
+      "institucion": "Cisco Networking Academy",
+      "programa": "Introducción a IoT"
+    },
+    {
+      "institucion": "Cisco Networking Academy",
+      "programa": "Cybersecurity Essentials"
+    }
+  ],
+  "certificaciones": [
+    {
+      "nombre": "Cisco Certified Support Technician (CCST) Networking",
+      "emisor": "Cisco",
+      "fecha": "2024-01",
+      "url": "https://www.credly.com/badges/74d8b3bc-6a5f-4f26-973b-2aeb974896c1"
+    },
+    {
+      "nombre": "Google IT Support Professional Certificate",
+      "emisor": "Google",
+      "fecha": "2020-09",
+      "url": "https://www.credly.com/badges/45bb386b-4fc3-4259-950f-6c622ace24c8"
+    }
+  ],
+  "enPreparacion": [
+    {
+      "nombre": "Cisco CCNA",
+      "descripcion": "Practico configuración y diagnóstico de redes en laboratorios."
+    }
+  ],
+  "habilidades": [
+    {
+      "categoria": "Redes",
+      "elementos": [
+        "Cisco IOS",
+        "TCP/IP",
+        "VLSM",
+        "VLAN",
+        "SSH",
+        "Diagnóstico de conectividad"
+      ]
+    },
+    {
+      "categoria": "Soporte TI",
+      "elementos": [
+        "Atención remota y presencial",
+        "Gestión de incidencias",
+        "Inventario de equipos",
+        "Administración de cuentas"
+      ]
+    },
+    {
+      "categoria": "Programación y automatización",
+      "elementos": [
+        "Python",
+        "Netmiko",
+        "Bash",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "categoria": "DevOps",
+      "elementos": [
+        "Linux",
+        "Docker",
+        "Git",
+        "GitHub",
+        "Jenkins",
+        "CI/CD"
+      ]
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "Devops-scripts",
+      "titulo": "Automatización de redes Cisco",
+      "descripcion": "Scripts de Python para conectarse a equipos Cisco por SSH y consultar datos geográficos mediante una API REST.",
+      "tecnologias": [
+        "Python",
+        "Netmiko",
+        "SSH",
+        "API REST"
+      ],
+      "url": "https://github.com/skoll43/Devops-scripts"
+    },
+    {
+      "id": "script_pisa",
+      "titulo": "Portal para redes locales",
+      "descripcion": "Permite compartir un archivo HTML desde Windows y abrirlo en otros equipos de la red mediante el nombre pisa.local, sin configurar el router.",
+      "tecnologias": [
+        "Windows",
+        "mDNS",
+        "HTML"
+      ],
+      "url": "https://github.com/skoll43/script_pisa"
+    },
+    {
+      "id": "jenkins_cicd_docker",
+      "titulo": "Despliegue de Flask con Jenkins",
+      "descripcion": "Pipeline de integración y despliegue continuo que usa Jenkins para automatizar el despliegue de una aplicación Flask en Docker.",
+      "tecnologias": [
+        "Docker",
+        "Jenkins",
+        "Flask",
+        "Bash"
+      ],
+      "url": "https://github.com/skoll43/jenkins_cicd_docker"
+    },
+    {
+      "id": "Artefactos-programacion",
+      "titulo": "Simuladores de sistemas",
+      "descripcion": "Simulaciones educativas de un horno industrial, un sistema de seguridad y otros procesos controlados desde la terminal.",
+      "tecnologias": [
+        "Python",
+        "CLI",
+        "GPIO"
+      ],
+      "url": "https://github.com/skoll43/Artefactos-programacion"
+    }
+  ],
+  "contacto": {
+    "invitacion": "¿Tu equipo necesita apoyo para documentar una red, resolver incidencias o automatizar tareas? Escríbeme para conversar.",
+    "correo": "avgmss6qu@mozmail.com",
+    "linkedin": "https://www.linkedin.com/in/lukas-lee/",
+    "github": "https://github.com/skoll43",
+    "credly": "https://www.credly.com/users/lukaslee/badges"
+  },
+  "interfaz": {
+    "secciones": {
+      "inicio": "Inicio",
+      "sobreMi": "Sobre mí",
+      "experiencia": "Experiencia laboral",
+      "formacion": "Formación",
+      "habilidades": "Habilidades técnicas",
+      "certificaciones": "Certificaciones",
+      "enPreparacion": "En preparación",
+      "proyectos": "Proyectos destacados",
+      "contacto": "Contacto"
+    },
+    "acciones": {
+      "contactar": "Contactar",
+      "proyectos": "Ver proyectos",
+      "repositorio": "Ver en GitHub",
+      "credencial": "Ver credencial",
+      "credly": "Ver perfil en Credly"
+    },
+    "formulario": {
+      "titulo": "Envíame un mensaje",
+      "nombre": "Tu nombre",
+      "correo": "Tu correo",
+      "empresa": "Empresa (opcional)",
+      "mensaje": "Tu mensaje",
+      "enviar": "Abrir aplicación de correo",
+      "aviso": "Podrás revisar y enviar el mensaje desde tu aplicación de correo."
+    },
+    "pie": "Contacto exclusivamente profesional."
+  }
+}
