@@ -24,7 +24,7 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
     `<p>${e(project.descripcion)}</p>${external(project.url, acciones.repositorio)}`
   )).join('');
   const studies = data.formacion.map(study =>
-    `<div class="row">${line(study.programa, study.institucion, study.inicio ? period(study.inicio, study.fin) : '')}</div>`
+    `<div class="row">${line(study.programa, study.institucion, study.anio ? `<span class="dates">${e(study.anio)}</span>` : study.inicio ? period(study.inicio, study.fin) : '')}</div>`
   ).join('');
   const certificates = data.certificaciones.map(cert =>
     `<div class="row">${external(cert.url, cert.nombre)}<span class="dates">${e(date(cert.fecha))}</span></div>`
