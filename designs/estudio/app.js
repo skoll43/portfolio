@@ -106,7 +106,7 @@ Portfolio.mount((data, utils) => {
       <p>${e(job.tipo || job.proyecto || '')}</p>
       <ul>${job.funciones.map(f => `<li>${e(f)}</li>`).join('')}</ul>`),
     habilidades: articles(data.habilidades, group => `<h3>${e(group.categoria)}</h3>${tags(group.elementos)}`),
-    formacion: articles(data.formacion, f => `<h3>${e(f.programa)}</h3>${e(f.institucion)} ${f.inicio ? ' · '+e(f.inicio)+' – '+e(f.fin) : ''}`),
+    formacion: articles(data.formacion, f => `<h3>${e(f.programa)}</h3>${e(f.institucion)} ${f.anio ? ' · ' + e(f.anio) : f.inicio ? ' · '+e(f.inicio)+' – '+e(f.fin) : ''}`),
     certificaciones: articles(data.certificaciones, c => `
       <small>${e(c.emisor)} · ${date(c.fecha)}</small><h3>${e(c.nombre)}</h3>${link(c.url,e(a.credencial))}`) +
       articles(data.enPreparacion, course => `<small>${e(s.enPreparacion)}</small><h3>${e(course.nombre)}</h3><p>${e(course.descripcion)}</p>`) + link(contact.credly,e(a.credly)),

@@ -63,7 +63,7 @@ Portfolio.mount((data, { escape: esc, icon, date, form, about }) => {
       ${section('habilidades',4,data.habilidades.map(group=>`
         <article><h3>${esc(group.categoria)}</h3>${tags(group.elementos)}</article>`).join(''))}
       ${section('formacion',5,data.formacion.map(item=>`
-        <article><h3>${esc(item.programa)}</h3><p>${esc(item.institucion)}${item.inicio ? ' · ' + esc(item.inicio) + ' – ' + esc(item.fin) : ''}</p></article>
+        <article><h3>${esc(item.programa)}</h3><p>${esc(item.institucion)}${item.anio ? ' · ' + esc(item.anio) : item.inicio ? ' · ' + esc(item.inicio) + ' – ' + esc(item.fin) : ''}</p></article>
       `).join(''))}
       ${section('certificaciones',6,data.certificaciones.map(cert=>`
         <article>

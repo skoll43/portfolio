@@ -103,7 +103,7 @@ Portfolio.mount((data, { escape: e, icon, photo, date, form, about }) => {
           ${list(data.formacion, study => `
             <article>
               <h3>${e(study.programa)}</h3>
-              <p>${e(study.institucion)} ${study.inicio ? ' · ' + e(study.inicio) + ' – ' + e(study.fin) : ''}</p>
+              <p>${e(study.institucion)} ${study.anio ? ' · ' + e(study.anio) : study.inicio ? ' · ' + e(study.inicio) + ' – ' + e(study.fin) : ''}</p>
             </article>`)}
         </div>
       </section>
