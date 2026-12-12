@@ -36,7 +36,7 @@ a:hover { text-decoration: underline; text-underline-offset: 4px }
 svg { width: 1.07em; height: 1.07em; flex: none }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
 .identity, nav, summary, .row, footer { display: flex; align-items: center; gap: 20px }
-.identity img { border-radius: 50%; object-fit: cover; object-position: center 4%; filter: grayscale(1) }
+.identity img { border-radius: 50%; object-fit: cover; object-position: center 4% }
 .identity p { color: var(--soft); margin-top: 4px; line-height: 1.4 }
 #theme {
   margin: 0 -10px 0 auto;
