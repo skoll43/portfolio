@@ -1,0 +1,118 @@
+:root{
+  --ink:#191915; --paper:#f7f5ed; --orange:#ff7344; --purple:#c5b3fc;
+  --yellow:#ffe583; --mint:#bfe3cf;
+  --radius:clamp(22px,2.4vw,34px); --gap:clamp(14px,1.5vw,22px);
+  --gutter:clamp(24px,2.3vw,34px); --panel:#efede2;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 16px/1.45 "DM Sans",sans-serif;letter-spacing:-.018em}
+body:has(dialog[open]){overflow:hidden}
+#app{width:min(92%,1220px);margin:auto}
+button,a{cursor:pointer;text-decoration:none;font:inherit;background:none;border:0;color:inherit;padding:0;letter-spacing:inherit;text-align:left}
+svg{flex-shrink:0;display:block}
+:focus-visible{outline:3px solid #4343ef;outline-offset:3px}
+header,nav,a,.wordmark,.place,.heading,.top,.more,footer,.bar,.contact,.go,.close{display:flex;align-items:center}
+header,footer,.heading,.bar,.top{justify-content:space-between}
+header{padding:clamp(20px,2.25vw,36px) 0}
+.wordmark{gap:10px;font-size:clamp(20px,2vw,28px);font-weight:850;letter-spacing:-.065em}
+.wordmark svg{width:1.5em;fill:var(--orange);stroke:var(--orange)}
+nav{gap:clamp(18px,2.5vw,36px);font-weight:700}
+a,.contact{gap:8px}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a svg,.contact svg,.place svg{font-size:1.2em}
+.contact{background:var(--ink);color:white;padding:13px 23px;border-radius:50px;gap:14px}
+.contact:hover{color:var(--ink);background:var(--orange)}
+main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+main>section,main>button,.more button{border-radius:var(--radius);padding:var(--gutter);background:var(--panel);position:relative;overflow:hidden}
+[data-panel=proyectos]{--panel:var(--purple)}
+[data-panel=experiencia]{--panel:var(--yellow)}
+[data-panel=habilidades]{--panel:var(--mint)}
+[data-panel=sobreMi],[data-panel=contacto]{--panel:var(--orange)}
+main .hero{background:var(--orange);grid-column:span 2;padding:clamp(30px,3.2vw,48px);display:flex;flex-direction:column;align-items:start;justify-content:space-between;gap:24px;min-height:clamp(338px,33vw,438px)}
+.place{font-weight:700;gap:6px;font-size:clamp(15px,1.27vw,18px)}
+h1{margin:0;font-weight:850;letter-spacing:-.058em;font-size:min(6.5vw,86px);line-height:.94}
+.hero p{margin:0;font-size:clamp(21px,2vw,28px);letter-spacing:-.046em;font-weight:600;line-height:1.14;max-width:12em;text-wrap:balance}
+.computer{position:absolute;width:46%;top:50%;right:1.5%;translate:0 -50%;rotate:-4deg;transition:rotate .4s ease}
+.hero:hover .computer{rotate:0deg}
+.portrait{isolation:isolate;display:flex;align-items:end;color:white}
+.portrait img,.portrait:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:-2;filter:grayscale(1);transition:transform .4s}
+.portrait:before{content:"";background:linear-gradient(transparent 50%,#121210b8);z-index:-1}
+.portrait:hover img{transform:scale(1.04)}
+.sticker{position:absolute;left:6%;top:6%;width:25%;rotate:-16deg;fill:var(--yellow);color:var(--ink);transition:rotate .4s}
+.portrait:hover .sticker{rotate:14deg}
+.heading,.title{font-weight:770;letter-spacing:-.055em;line-height:1.08;font-size:clamp(27px,2.9vw,39px);width:100%}
+.go,.close{border-radius:50%;border:1.5px solid;width:clamp(40px,3.4vw,49px);aspect-ratio:1;justify-content:center;font-size:24px;transition:background .2s,color .2s;flex-shrink:0}
+button:is(:hover,:focus-visible) .go,.close:hover{color:white;background:var(--ink);border-color:var(--ink)}
+.portrait:hover .go{color:var(--ink);background:white}
+.tile{display:flex;flex-direction:column;align-items:start}
+.top{width:100%;align-items:start;margin-bottom:clamp(17px,1.6vw,24px)}
+.art{width:clamp(84px,8vw,111px);rotate:-8deg;transition:transform .25s}
+.tile:nth-child(even) .art{rotate:7deg}
+.tile:hover .art{transform:translateY(-4px) rotate(8deg)}
+.teaser{font-size:clamp(15px,1.28vw,18px);margin-top:8px}
+.more{grid-column:1/-1;gap:var(--gap)}
+.more .heading{font-size:clamp(22px,2.2vw,31px)}
+footer{padding:28px 4px 38px;font-size:14px}
+dialog{width:min(630px,92vw);max-height:85dvh;border:none;background:var(--paper);padding:0;border-radius:24px;color:inherit;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(26,22,21,.62);backdrop-filter:blur(5px)}
+.bar{position:sticky;top:0;background:var(--panel);padding:20px var(--gutter);gap:12px}
+h2,h3{margin:0;font-size:clamp(24px,3vw,36px);line-height:1.1;letter-spacing:-.05em}
+h3{font-size:23px;margin:7px 0}
+.body{padding:var(--gutter);font-size:17px;line-height:1.55}
+article:not(:first-child){margin-top:25px;padding-top:24px;border-top:1px solid #18161333}
+.body p{margin:0 0 16px}
+.body a{font-weight:750;font-size:16px}
+.body article a{margin-top:18px}
+.body .email{overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{background:color-mix(in srgb,var(--panel),transparent 47%);padding:4px 11px;border-radius:18px;font-size:14px}
+ul{padding-left:20px}
+li+li{margin-top:10px}
+@media(max-width:930px){
+  :root{--gutter:20px}
+  main .hero{min-height:290px}
+  .hero p{max-width:10em;font-size:19px}
+  .teaser{font-size:14px}
+  .heading,.title{font-size:25px}
+  .more .heading{font-size:23px}
+}
+@media(max-width:760px){
+  main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .hero{min-height:0;gap:22px}
+  .computer{width:42%;right:3%}
+  h1{font-size:10vw}
+  .hero p{max-width:12em;font-size:clamp(18px,3.3vw,23px)}
+  .heading,.title{font-size:clamp(22px,4vw,27px)}
+  nav span{display:none}
+  .more{flex-direction:column}
+  .contact{font-size:14px;padding:10px 16px}
+  .sticker{width:30%}
+  .go{width:35px;font-size:21px}
+}
+@media(max-width:540px){
+  :root{--gutter:16px;--gap:11px;--radius:19px}
+  .wordmark{gap:6px}
+  .contact svg{display:none}
+  nav{gap:15px}
+  main .hero{padding:22px;gap:18px}
+  .place{font-size:13px}
+  h1{font-size:10vw}
+  .computer{width:45%;right:1%}
+  .hero p{font-size:4.1vw}
+  .tile .go{width:27px;font-size:17px}
+  .portrait .go{width:27px;font-size:17px}
+  .art{width:60%}
+  .teaser{font-size:13px;line-height:1.26}
+  .heading,.title{font-size:5.1vw}
+  footer{flex-direction:column;gap:4px}
+  .body{font-size:16px}
+  .more .heading{font-size:21px}
+}
+@media(max-width:370px){
+  .wordmark{font-size:17px}
+  .contact{padding:9px 12px}
+  nav{gap:10px}
+  :root{--gutter:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.message-form{--field-radius:12px;--form-fill:var(--ink);--form-ink:white;margin-bottom:18px}

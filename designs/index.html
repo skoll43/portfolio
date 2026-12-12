@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <title>Comparar diseños del portafolio</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <header>
+    <a class="compare" href="#comparar" aria-label="Comparar los tres diseños" title="Comparar los tres diseños">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="4" width="5" height="16" rx="1"/><rect x="17" y="4" width="5" height="16" rx="1"/></svg>
+      <span>Comparar</span>
+    </a>
+    <nav aria-label="Elegir diseño">
+      <a href="#editorial"><i></i>Editorial</a>
+      <a href="#red"><i></i>Red</a>
+      <a href="#estudio"><i></i>Estudio</a>
+    </nav>
+    <div class="tools">
+      <div class="device" role="group" aria-label="Tamaño de pantalla">
+        <button id="desktop" aria-label="Escritorio" title="Escritorio" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg></button>
+        <button id="mobile" aria-label="Móvil" title="Móvil" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="1.5" width="13" height="21" rx="2.5"/><path d="M11 19h2"/></svg></button>
+      </div>
+      <a id="open" href="editorial/" target="_blank" rel="noopener" aria-label="Abrir sin controles en otra pestaña" title="Abrir sin controles en otra pestaña"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M10 4H4v16h16v-6"/></svg></a>
+    </div>
+  </header>
+  <main></main>
+  <noscript>Activa JavaScript para ver el portafolio.</noscript>
+  <script src="viewer.js"></script>
+</body>
+</html>
