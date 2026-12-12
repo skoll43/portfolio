@@ -53,11 +53,11 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
     </header>
     <main>
       ${section('experiencia', jobs)}
-      ${section('proyectos', projects)}
+      ${section('sobreMi', about)}
       ${section('habilidades', skills)}
       ${section('formacion', studies)}
       ${section('certificaciones', certificates + preparation + external(contacto.credly, acciones.credly))}
-      ${section('sobreMi', about)}
+      ${section('proyectos', projects)}
       ${section('contacto', `<p>${e(contacto.invitacion)}</p>
         <a href="${mail}">${e(contacto.correo)}${icon('external')}</a>
         ${disclosure(e(interfaz.formulario.titulo), form)}`)}
