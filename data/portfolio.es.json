@@ -11,8 +11,19 @@
     },
     "presentacion": "Me interesa cómo funcionan las redes y cómo hacerlas más confiables. Combino soporte TI, automatización con Python y prácticas DevOps. Disfruto aprender, experimentar y documentar lo que construyo.",
     "sobreMi": [
-      "En el Hospital Penco-Lirquén atendí incidencias de conectividad, habilité puntos de red y participé en la automatización de tareas del equipo de TI.",
-      "Para la aplicación en línea de PISA 2025, evalué la infraestructura de distintos colegios y acompañé a los equipos durante la prueba. En mis proyectos uso Python para automatizar tareas de red y Docker y Jenkins para desplegar aplicaciones."
+      "He dado soporte técnico en el Hospital Penco-Lirquén y preparado las redes de colegios del Biobío para PISA 2025.",
+      "En GitHub contribuí a Containerlab, una herramienta para crear laboratorios de redes. Mi cambio permite copiar y ejecutar un comando de configuración sin tener que escribir el nombre de usuario.",
+      "También publiqué una guía para instalar Aider en Android con Termux y compartí 20 paquetes precompilados para agilizar la instalación."
+    ],
+    "enlacesSobreMi": [
+      {
+        "texto": "Containerlab",
+        "url": "https://github.com/srl-labs/containerlab/pull/3297"
+      },
+      {
+        "texto": "instalar Aider en Android con Termux",
+        "url": "https://github.com/skoll43/aider-chat-termux-wheels"
+      }
     ]
   },
   "experiencia": [

@@ -1,4 +1,4 @@
-Portfolio.mount((data, { escape: esc, icon, date, form }) => {
+Portfolio.mount((data, { escape: esc, icon, date, form, about }) => {
   const { perfil, contacto, interfaz: { secciones, acciones } } = data;
   const names = perfil.nombre.split(' ');
   const first = names.slice(0,-1).join(' ');
@@ -8,7 +8,6 @@ Portfolio.mount((data, { escape: esc, icon, date, form }) => {
     <a href="${esc(contacto.github)}" ${outside}>${icon('github')} GitHub</a>
     <a href="${esc(contacto.linkedin)}" ${outside}>${icon('linkedin')} LinkedIn</a>
   </div>`;
-  const paragraphs = items => items.map(it=>`<p>${esc(it)}</p>`).join('');
   const navItems = ['inicio','sobreMi','experiencia','proyectos','habilidades','contacto'];
   const section = (id, index, content, className = 'split') => `
     <section id="${id}" class="wrap ${className}">
@@ -46,7 +45,7 @@ Portfolio.mount((data, { escape: esc, icon, date, form }) => {
         </div>
         <div class="space" aria-hidden="true"><canvas></canvas></div>
       </div></section>
-      ${section('sobreMi',1,paragraphs(perfil.sobreMi),'split about')}
+      ${section('sobreMi',1,about,'split about')}
       ${section('experiencia',2,data.experiencia.map(job=>`
         <article>
           <div class="period">${esc(date(job.inicio))} – ${esc(date(job.fin))}</div>

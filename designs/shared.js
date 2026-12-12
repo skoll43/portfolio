@@ -56,6 +56,23 @@
       + '&body=' + encodeURIComponent(body.join('\r\n'));
   }
 
+  function about({sobreMi, enlacesSobreMi = []}) {
+    return sobreMi.map(text => {
+      let remaining = text;
+      let html = '';
+      const links = enlacesSobreMi.filter(link => link.texto && link.url.startsWith('https://'))
+        .sort((a, b) => text.indexOf(a.texto) - text.indexOf(b.texto));
+      for (const {texto, url} of links) {
+        const index = remaining.indexOf(texto);
+        if (index < 0) continue;
+        html += escape(remaining.slice(0, index)) +
+          `<a class="about-link" href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(texto)}</a>`;
+        remaining = remaining.slice(index + texto.length);
+      }
+      return `<p>${html}${escape(remaining)}</p>`;
+    }).join('');
+  }
+
   async function mount(render) {
     try {
       const response = await fetch(new URL('data/portfolio.es.json', base));
@@ -65,7 +82,7 @@
       document.documentElement.lang = data.idioma;
       document.title = data.perfil.nombre + ' — ' + data.perfil.titular;
       document.addEventListener('submit', event => draft(event, data));
-      await render(data, {escape, date, icon, photo, form: contactForm(data)});
+      await render(data, {escape, date, icon, photo, form: contactForm(data), about: about(data.perfil)});
       document.documentElement.dataset.ready = 'true';
     } catch (err) {
       console.error(err);

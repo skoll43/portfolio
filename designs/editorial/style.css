@@ -132,3 +132,4 @@ footer a:hover { color: inherit; text-decoration: underline; text-underline-offs
 }
 footer { --field-radius: 0; --form-fill: var(--paper); --form-ink: var(--ink) }
 footer .message-form button { border-radius: 99px }
+.story .about-link { display: inline; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em }

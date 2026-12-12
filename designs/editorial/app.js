@@ -1,4 +1,4 @@
-Portfolio.mount((data, { escape: e, icon, photo, date, form }) => {
+Portfolio.mount((data, { escape: e, icon, photo, date, form, about }) => {
   const { perfil: person, interfaz: ui, contacto: contact } = data;
   const { secciones: labels, acciones: actions } = ui;
   const parts = person.nombre.trim().split(/\s+/);
@@ -61,7 +61,7 @@ Portfolio.mount((data, { escape: e, icon, photo, date, form }) => {
       </section>
       <section class="spread" id="sobreMi">
         ${title('sobreMi', 1)}
-        <div class="story">${list(person.sobreMi, line => `<p>${e(line)}</p>`)}</div>
+        <div class="story">${about}</div>
       </section>
       <section class="spread" id="experiencia">
         ${title('experiencia', 2)}

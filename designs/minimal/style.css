@@ -105,3 +105,4 @@ footer a { white-space: nowrap }
   .identity img { width: 46px; height: 46px }
   nav { column-gap: 14px }
 }
+#sobreMi .about-link { display: inline; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em }

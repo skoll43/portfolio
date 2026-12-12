@@ -1,4 +1,4 @@
-Portfolio.mount((data, {escape: e, date, icon, photo, form}) => {
+Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
   const {perfil, contacto, interfaz} = data;
   const {secciones, acciones} = interfaz;
   const external = (url, label) =>
@@ -57,7 +57,7 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form}) => {
       ${section('habilidades', skills)}
       ${section('formacion', studies)}
       ${section('certificaciones', certificates + preparation + external(contacto.credly, acciones.credly))}
-      ${section('sobreMi', perfil.sobreMi.map(text => `<p>${e(text)}</p>`).join(''))}
+      ${section('sobreMi', about)}
       ${section('contacto', `<p>${e(contacto.invitacion)}</p>
         <a href="${mail}">${e(contacto.correo)}${icon('external')}</a>
         ${disclosure(e(interfaz.formulario.titulo), form)}`)}

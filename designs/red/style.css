@@ -119,3 +119,4 @@ article .inline { margin-top: 15px }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
 }
+.about .about-link { display: inline; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em }

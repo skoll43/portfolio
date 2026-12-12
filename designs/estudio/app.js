@@ -98,7 +98,7 @@ Portfolio.mount((data, utils) => {
   ];
   const articles = (items, render) => items.map(item => `<article>${render(item)}</article>`).join('');
   const panels = {
-    sobreMi: `<p>${e(profile.presentacion)}</p>${profile.sobreMi.map(text => `<p>${e(text)}</p>`).join('')}`,
+    sobreMi: `<p>${e(profile.presentacion)}</p>${utils.about}`,
     proyectos: articles(data.proyectos, p => `<h3>${e(p.titulo)}</h3><p>${e(p.descripcion)}</p>${tags(p.tecnologias)}${link(p.url, e(a.repositorio))}`),
     experiencia: articles(data.experiencia, job => `
       <small>${date(job.inicio)} – ${date(job.fin)} · ${e(job.ubicacion)}</small>
