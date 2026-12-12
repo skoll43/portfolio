@@ -12,7 +12,7 @@
     "presentacion": "Me interesa cómo funcionan las redes y cómo hacerlas más confiables. Combino soporte TI, automatización con Python y prácticas DevOps. Disfruto aprender, experimentar y documentar lo que construyo.",
     "sobreMi": [
       "Tras reportar un fallo en Windows, aporté siete commits a Context Mode. Automaticé la configuración de instrucciones para GitHub Copilot en VS Code, Gemini CLI y OpenCode. También corregí fallos en la carga de módulos y la ejecución de pruebas.",
-      "En Containerlab, una herramienta para crear laboratorios de redes, simplifiqué un comando de configuración para que use el nombre del usuario actual de forma automática.",
+      "Containerlab permite probar topologías de red con contenedores sin montar un laboratorio físico. En Linux, el instalador pedía escribir el nombre de usuario en el comando para unirse al grupo clab_admins. Sustituí ese paso por la variable $USER para que cualquiera pueda copiar y ejecutar el comando directamente.",
       "Para facilitar la instalación de Aider en Android con Termux, publiqué una guía paso a paso y compartí 20 paquetes precompilados."
     ],
     "enlacesSobreMi": [
