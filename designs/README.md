@@ -7,6 +7,7 @@ Desde la raíz del repositorio, inicia un servidor estático con `python3 -m htt
 | `designs/editorial/` | Retrato y experiencia en secciones desplegables |
 | `designs/red/` | Globo interactivo con animación que respeta las preferencias de movimiento |
 | `designs/estudio/` | Tarjetas ilustradas y paneles por categoría |
+| `designs/minimal/` | Una columna, enlaces directos y detalles desplegables |
 
 Cada página lee [el mismo JSON](../data/portfolio.es.json) mediante `shared.js`. Para actualizar el contenido, edita ese archivo y recarga la página. Las rutas se resuelven desde el archivo de JavaScript compartido para admitir subdirectorios de GitHub Pages.
 

@@ -2,7 +2,12 @@ const main = document.querySelector('main');
 const openDesign = document.querySelector('#open');
 const tabs = Array.from(document.querySelectorAll('nav a'));
 const compare = document.querySelector('.compare');
-const descriptions = ["Retrato en blanco y negro y tipografía clásica.", "Globo interactivo y conexiones animadas.", "Ilustraciones y fichas que se abren al pulsar."];
+const descriptions = [
+  "Retrato en blanco y negro y tipografía clásica.",
+  "Globo interactivo y conexiones animadas.",
+  "Ilustraciones y fichas que se abren al pulsar.",
+  "Una columna, enlaces directos y detalles desplegables."
+];
 const devices = document.querySelectorAll('.device button');
 const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
 
