@@ -117,3 +117,6 @@ li+li{margin-top:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .message-form{--field-radius:12px;--form-fill:var(--ink);--form-ink:white;margin-bottom:18px}
 .body .about-link { display: inline; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em }
+.portrait { container-type: inline-size }
+.portrait .heading { font-size: min(37px, 12.8cqi) }
+.portrait .go { position: absolute; top: var(--gutter); right: var(--gutter); background: var(--ink); border-color: transparent }

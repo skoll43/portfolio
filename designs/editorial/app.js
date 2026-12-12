@@ -37,7 +37,7 @@ Portfolio.mount((data, { escape: e, icon, photo, date, form, about }) => {
     <header class="wrap" id="inicio">
       ${logo}
       <nav id="navegacion" aria-label="Principal">
-        ${list(nav, key => `<a href="#${key}">${e(labels[key].split(' laboral')[0].split(' destacados')[0])}</a>`)}
+        ${list(nav, key => `<a href="#${key}">${e(labels[key].split(' ')[0])}</a>`)}
       </nav>
       <a class="pill contact" href="#contacto">${e(labels.contacto)}${icon('external')}</a>
       <button type="button" aria-controls="navegacion" aria-expanded="false" aria-label="Menú">${icon('menu')}</button>

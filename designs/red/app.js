@@ -27,7 +27,7 @@ Portfolio.mount((data, { escape: esc, icon, date, form, about }) => {
       <button id="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menú">${icon('menu')}</button>
       <nav id="nav">${navItems.map(id=>id==='contacto'
         ? `<a href="#contacto" class="btn">${esc(secciones.contacto)} ${icon('external')}</a>`
-        : `<a href="#${id}">${esc(secciones[id].split(' ').slice(0,id==='sobreMi'?2:1).join(' '))}</a>`
+        : `<a href="#${id}">${esc(secciones[id].split(' ')[0])}</a>`
       ).join('')}</nav>
     </div></header>
     <main>

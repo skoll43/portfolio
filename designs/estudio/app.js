@@ -131,7 +131,7 @@ Portfolio.mount((data, utils) => {
       <button class="portrait" data-panel="sobreMi">
         <img src="${e(photo)}" alt="${e(profile.foto.alt)}">
         ${badge}
-        <span class="heading">${e(s.sobreMi)}${arrow}</span>
+        <span class="heading">${e(s.sobreMi.split(" ")[0])}${arrow}</span>
       </button>
       ${tiles.map(([key, teaser]) => `<button class="tile" data-panel="${key}">
         <span class="top">${drawing('0 0 120 110',accents[key],'art')}${arrow}</span>
