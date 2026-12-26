@@ -25,10 +25,6 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
     `<p>${[job.tipo, job.proyecto, job.ubicacion].filter(Boolean).map(e).join(' · ')}</p>
      <ul>${job.funciones.map(task => `<li>${e(task)}</li>`).join('')}</ul>`
   )).join('');
-  const projects = data.proyectos.map(project => disclosure(
-    line(project.titulo, project.tecnologias.join(' · ')),
-    `<p>${e(project.descripcion)}</p>${external(project.url, acciones.repositorio)}`
-  )).join('');
   const studies = data.formacion.map(study =>
     `<div class="row">${line(study.programa, study.institucion, study.anio ? `<span class="dates">${e(study.anio)}</span>` : study.inicio ? period(study.inicio, study.fin) : '')}</div>`
   ).join('');
@@ -64,7 +60,6 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
       ${section('habilidades', skills)}
       ${section('formacion', studies)}
       ${section('certificaciones', certificates + preparation + external(contacto.credly, acciones.credly))}
-      ${section('proyectos', projects)}
       ${section('contacto', `<p>${e(contacto.invitacion)}</p>
         <a href="${mail}">${e(contacto.correo)}${icon('external')}</a>
         ${disclosure(e(interfaz.formulario.titulo), form)}`)}
