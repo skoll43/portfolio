@@ -4,6 +4,12 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
   const external = (url, label) =>
     `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${e(label)}${icon('external')}</a>`;
   const mail = 'mailto:' + e(contacto.correo);
+  const profileLink = (name, label, url) => {
+    const address = url.replace(/^https:\/\/(www\.)?/, '').replace(/\/$/, '');
+    return `<a href="${e(url)}" target="_blank" rel="noopener noreferrer">
+      ${icon(name)}<span class="label">${label}</span><span class="address">${e(address)}</span>
+    </a>`;
+  };
   const section = (id, content) => `<section id="${id}">
     <h2>${e(secciones[id])}</h2>${content}
   </section>`;
@@ -45,10 +51,11 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
       </div>
       <p class="intro">${e(perfil.presentacion)}</p>
       <nav aria-label="Contacto profesional">
-        <a href="${mail}">${icon('mail')}Correo</a>
-        <a href="${e(contacto.github)}" target="_blank" rel="noopener noreferrer">${icon('github')}GitHub</a>
-        <a href="${e(contacto.linkedin)}" target="_blank" rel="noopener noreferrer">${icon('linkedin')}LinkedIn</a>
-        <span>${icon('location')}${e(perfil.ubicacion)}</span>
+        <a href="${mail}">${icon('mail')}<span class="label">Correo</span><span class="address">${e(contacto.correo)}</span></a>
+        ${profileLink('github', 'GitHub', contacto.github)}
+        ${profileLink('linkedin', 'LinkedIn', contacto.linkedin)}
+        <span class="location">${icon('location')}${e(perfil.ubicacion)}</span>
+        <button type="button" id="print" title="Imprimir o guardar en PDF (A4)" aria-label="Imprimir o guardar en PDF (A4)">${icon('print')}PDF</button>
       </nav>
     </header>
     <main>
@@ -63,6 +70,22 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
         ${disclosure(e(interfaz.formulario.titulo), form)}`)}
     </main>
     <footer><span>${e(interfaz.pie)}</span><a href="#app">${e(secciones.inicio)} ↑</a></footer>`;
+
+  document.querySelector('#print').addEventListener('click', () => window.print());
+
+  // Native print and the PDF button should include every disclosure, then restore the reader's view.
+  const openedForPrint = new Set();
+  window.addEventListener('beforeprint', () => {
+    document.querySelectorAll('main details:not([open])').forEach(item => {
+      if (item.closest('#contacto')) return;
+      openedForPrint.add(item);
+      item.open = true;
+    });
+  });
+  window.addEventListener('afterprint', () => {
+    openedForPrint.forEach(item => { item.open = false; });
+    openedForPrint.clear();
+  });
 
   const theme = document.querySelector('#theme');
   theme.addEventListener('click', () => {
