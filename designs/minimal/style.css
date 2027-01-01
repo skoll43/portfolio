@@ -78,8 +78,12 @@ summary:hover svg { color: var(--ink) }
 details[open] summary svg { transform: rotate(180deg) }
 .entry { display: grid; gap: 3px }
 strong { font-weight: 580; letter-spacing: -.024em }
-.entry > span, .dates, footer { font-size: 15px; color: var(--soft) }
+.entry > span, .keywords, .dates, footer { font-size: 15px; color: var(--soft) }
 .dates { margin-left: auto; font-size: 14px; white-space: nowrap; font-variant-numeric: tabular-nums }
+.certificate { display: grid; grid-template-columns: 1fr auto; row-gap: 3px }
+.certificate a { justify-self: start }
+.keywords { grid-area: 2 / 1 / auto / -1; text-wrap: balance }
+.keywords span { white-space: nowrap }
 .expanded { padding-bottom: 20px; font-size: 16px }
 .expanded a { color: var(--ink) }
 ul { padding-left: 20px; margin: 12px 0 0 }
@@ -107,7 +111,8 @@ footer a { white-space: nowrap }
   summary, .row { display: grid; grid-template-columns: 1fr auto; gap: 5px 12px; font-size: 16px }
   summary svg { grid-column: 2; grid-row: 1 / span 2 }
   .dates { grid-column: 1; margin: 0; font-size: 13px }
-  .entry > span { font-size: 14px }
+  .entry > span, .keywords { font-size: 14px }
+  .certificate a { justify-self: stretch }
   .row a { justify-content: space-between }
   .row { grid-template-columns: 1fr }
   footer { font-size: 13px }

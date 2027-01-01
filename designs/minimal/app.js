@@ -28,9 +28,14 @@ Portfolio.mount((data, {escape: e, date, icon, photo, form, about }) => {
   const studies = data.formacion.map(study =>
     `<div class="row">${line(study.programa, study.institucion, study.anio ? `<span class="dates">${e(study.anio)}</span>` : study.inicio ? period(study.inicio, study.fin) : '')}</div>`
   ).join('');
-  const certificates = data.certificaciones.map(cert =>
-    `<div class="row">${external(cert.url, cert.nombre)}<span class="dates">${e(date(cert.fecha))}</span></div>`
-  ).join('');
+  const certificates = data.certificaciones.map(cert => {
+    const keywords = cert.palabrasClave?.map(term => `<span>${e(term)}</span>`).join('&nbsp;· ');
+    return `<div class="row certificate">
+      ${external(cert.url, cert.nombre)}
+      ${keywords ? `<span class="keywords">${keywords}</span>` : ''}
+      <span class="dates">${e(date(cert.fecha))}</span>
+    </div>`;
+  }).join('');
   const preparation = data.enPreparacion.map(course =>
     disclosure(line(course.nombre, secciones.enPreparacion), e(course.descripcion))
   ).join('');
