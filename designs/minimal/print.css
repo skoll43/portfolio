@@ -78,6 +78,7 @@ li + li { margin-top: 1mm }
 #formacion .row + .row, #certificaciones .row + .row { margin-top: .9mm }
 #certificaciones .row a { display: inline; text-wrap: balance }
 #certificaciones .row a svg { margin-left: .25em; vertical-align: middle }
+#certificaciones .keywords { font-size: 9.5pt }
 #certificaciones details { margin-top: 1.2mm }
 #certificaciones > a { margin-top: 1.5mm; font-size: 9pt }
 
